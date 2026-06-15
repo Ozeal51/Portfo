@@ -21,9 +21,8 @@ export default function About() {
             >
               <h2 className="h3 fw-semibold mb-3">About Me</h2>
               <p className="text-body-secondary mb-3">
-                I’m Hosea, a passionate full-stack developer who loves turning ideas into
-                reliable, user-focused products. I enjoy working across the stack—from polished
-                interfaces to resilient APIs—and I’m especially excited about building AI-powered
+                I’m Hosea, a senior software engineer with expertise in full-stack development, cloud infrastructure, and DevOps. Experienced in Building scalable applications, automating deployment,
+                  and delivering relaibale software solutions using modern technologies such as TypeScript, React, Node.js, AWS, Docker,and kubernetes. I’m passionate about solving complex problems and building high-quality software.
                 features that make software smarter and workflows faster.
               </p>
               <p className="mb-0">

@@ -16,6 +16,7 @@ const navItems = [
 
 export default function SiteNavbar() {
   const { theme, toggleTheme } = useTheme()
+  
 
   return (
     <Navbar

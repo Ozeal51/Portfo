@@ -51,7 +51,7 @@ export default function Contact() {
               viewport={{ once: true, amount: 0.4 }}
               transition={{ duration: reduceMotion ? 0 : 0.6, delay: reduceMotion ? 0 : 0.05 }}
             >
-              Want to build something together? Send a message and I’ll respond as soon as possible.
+              Want to build something? Send a message and I’ll respond as soon as possible.
             </motion.p>
           </Col>
         </Row>
