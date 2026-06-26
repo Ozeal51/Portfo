@@ -5,6 +5,7 @@ import Col from 'react-bootstrap/Col'
 import Card from 'react-bootstrap/Card'
 import Stack from 'react-bootstrap/Stack'
 import Badge from 'react-bootstrap/Badge'
+import { label } from 'framer-motion/client'
 
 function SkillBar({ label, level }) {
   const reduceMotion = useReducedMotion()
@@ -32,11 +33,11 @@ const skillGroups = [
   {
     title: 'Frontend',
     items: [
-      { label: 'HTML', level: 92 },
-      { label: 'CSS', level: 88 },
-      { label: 'JavaScript', level: 90 },
-      { label: 'React', level: 90 },
-      { label: 'TypeScript', level: 78 },
+      { label: 'HTML', level: 98 },
+      { label: 'CSS', level: 99 },
+      { label: 'JavaScript', level: 99 },
+      { label: 'React', level: 99 },
+      { label: 'TypeScript', level: 98 },
     ],
   },
   {
@@ -44,17 +45,18 @@ const skillGroups = [
     items: [
       { label: 'Node.js', level: 85 },
       { label: 'Express', level: 82 },
-      { label: 'MongoDB', level: 78 },
+      { label: 'MongoDB', level: 98 },
+      { label: 'Docker' , level: 90 },
     ],
   },
   {
     title: 'Tools & Technologies',
     items: [
-      { label: 'Git & GitHub', level: 86 },
+      { label: 'Git & GitHub', level: 96 },
       { label: 'REST APIs', level: 88 },
-      { label: 'Redux', level: 76 },
-      { label: 'Vercel', level: 80 },
-      { label: 'Docker (optional)', level: 62 },
+      { label: 'Redux', level: 86 },
+      { label: 'Vercel', level: 90 },
+      { label: 'Docker ', level: 90 },
     ],
   },
   {

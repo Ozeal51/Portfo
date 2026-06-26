@@ -47,7 +47,7 @@ export default function Journey() {
               viewport={{ once: true, amount: 0.4 }}
               transition={{ duration: reduceMotion ? 0 : 0.6, delay: reduceMotion ? 0 : 0.05 }}
             >
-              From fundamentals to full-stack delivery—and now building AI-enhanced applications.
+              From fundamentals to full-stack delivery—and now building Real life applications. e.g Akpu4all
             </motion.p>
           </Col>
         </Row>

@@ -56,7 +56,7 @@ export default function Hero() {
                   Contact Me
                 </Button>
                 <Button
-                  href="../assets/FSD Updated Cv.pdf"
+                  href="https://drive.google.com/file/d/1MYeJRuSdbUaqXaZOeHxKffQ6FzKOC8XK/view?usp=drivesdk"
                   variant="outline-secondary"
                   download
                   target="_blank"

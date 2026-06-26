@@ -45,10 +45,10 @@ export default function About() {
                   <Card.Title className="h5 fw-semibold mb-3">What I Do</Card.Title>
                   <ListGroup variant="flush">
                     <ListGroup.Item className="px-0">
-                      Frontend development with modern, responsive UI
+                      Frontend development with modern, responsive UI (MERN STACK)
                     </ListGroup.Item>
                     <ListGroup.Item className="px-0">
-                      Backend development for scalable services and databases
+                      Backend development for scalable services and databases (Docker, Kubernetes,)
                     </ListGroup.Item>
                     <ListGroup.Item className="px-0">
                       API integration and secure data-driven workflows
