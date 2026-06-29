@@ -1,1 +1,1 @@
-This a personal portfolio developed my Hosea using React and Node Js for personal use only
+This a personal portfolio developed my Hosea using React and Node Js for personal use only in tech.
